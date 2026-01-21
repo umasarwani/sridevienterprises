@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Devi Enterprises</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('background.jpg') no-repeat center center/cover;
+      color: #fff;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.6);
+      min-height: 100vh;
+      padding: 16px;
+    }
+    header {
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+    header p {
+      font-size: 14px;
+    }
+    section {
+      margin-top: 30px;
+    }
+    h2 {
+      border-bottom: 2px solid #fff;
+      padding-bottom: 5px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .contact-box {
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #fff;
+      padding: 14px 18px;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+    .lang-buttons button {
+      margin: 5px;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <header>
+      <h1 id="title">Sri Devi Enterprises</h1>
+      <p id="tagline">We sell and supply all kinds of building materials, hardware and sanitary</p>
+      <p>📞 <a href="tel:7893044056" style="color:#fff;">7893044056</a></p>
+    </header>
+
+    <div class="lang-buttons">
+      <button onclick="setLang('en')">English</button>
+      <button onclick="setLang('te')">తెలుగు</button>
+      <button onclick="setLang('hi')">हिंदी</button>
+    </div>
+
+    <section>
+      <h2 id="aboutTitle">About Us</h2>
+      <p id="aboutText">Sri Devi Enterprises is a trusted supplier of quality construction materials, hardware and sanitary products.</p>
+    </section>
+
+    <section>
+      <h2 id="productTitle">Products</h2>
+      <ul id="productList">
+        <li>Bricks & Cement Blocks</li>
+        <li>Sand & Aggregates</li>
+        <li>Roofing Sheets</li>
+        <li>Concrete Mixers</li>
+        <li>Sanitary & Plumbing Items</li>
+        <li>Hardware & Tools</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 id="contactTitle">Contact</h2>
+      <div class="contact-box">
+        <p>📧 Admin Email: <strong>admin@sridevienterprises.com</strong></p>
+        <p>📍 Location: Google Maps (can be added)</p>
+      </div>
+    </section>
+  </div>
+
+  <a class="whatsapp" href="https://wa.me/917893044056" target="_blank">WhatsApp</a>
+
+  <script>
+    const data = {
+      en: {
+        title: 'Sri Devi Enterprises',
+        tagline: 'We sell and supply all kinds of building materials, hardware and sanitary',
+        aboutTitle: 'About Us',
+        aboutText: 'Sri Devi Enterprises is a trusted supplier of quality construction materials, hardware and sanitary products.',
+        productTitle: 'Products',
+        contactTitle: 'Contact'
+      },
+      te: {
+        title: 'శ్రీ దేవి ఎంటర్‌ప్రైజెస్',
+        tagline: 'అన్ని రకాల నిర్మాణ సామగ్రి, హార్డ్‌వేర్ మరియు శానిటరీ సరఫరా చేస్తాము',
+        aboutTitle: 'మా గురించి',
+        aboutText: 'నిర్మాణ సామగ్రి సరఫరాలో విశ్వసనీయమైన సంస్థ.',
+        productTitle: 'ఉత్పత్తులు',
+        contactTitle: 'సంప్రదించండి'
+      },
+      hi: {
+        title: 'श्री देवी एंटरप्राइजेज',
+        tagline: 'हम सभी प्रकार की निर्माण सामग्री, हार्डवेयर और सैनिटरी की आपूर्ति करते हैं',
+        aboutTitle: 'हमारे बारे में',
+        aboutText: 'निर्माण सामग्री के लिए एक भरोसेमंद सप्लायर।',
+        productTitle: 'उत्पाद',
+        contactTitle: 'संपर्क करें'
+      }
+    };
+
+    function setLang(lang) {
+      document.getElementById('title').innerText = data[lang].title;
+      document.getElementById('tagline').innerText = data[lang].tagline;
+      document.getElementById('aboutTitle').innerText = data[lang].aboutTitle;
+      document.getElementById('aboutText').innerText = data[lang].aboutText;
+      document.getElementById('productTitle').innerText = data[lang].productTitle;
+      document.getElementById('contactTitle').innerText = data[lang].contactTitle;
+    }
+  </script>
+</body>
+</html>
